@@ -1,19 +1,7 @@
 <div align="right">
-<a style="text-decoration: none" target="_blank"href="https://github.com/pablordata">
-<img width="200"src="https://img.shields.io/badge/-VISITAS     DEL     PERFIL-gray?style=for-the-badge&logo=GitHub&labelColor=gray"><img width="69"src="https://komarev.com/ghpvc/?username=pablordata&label=&color=ff652f&style=for-the-badge&logo=star" alt="pablordata" style="padding-right:20px;">
-</a>
-<a style="text-decoration: none" target="_blank" href="mailto:pablor.data@gmail.com" >
-<img width="195"src="https://img.shields.io/badge/pablor.data@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white">
-</a>
-<a style="text-decoration: none" target="_blank" href="https://www.linkedin.com/in/pablordata/" >
-<img width="80"src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white">
-</a>
-<a style="text-decoration: none" target="_blank" href="https://platzi.com/p/PabloRivera/" >
-<img width="120"src="https://img.shields.io/badge/Perfil_Platzi-09e989?style=for-the-badge&logo=platzi&logoColor=white">
-</a>
-<a style="text-decoration: none" target="_blank" href="https://buymeacoffee.com/pablordata" >
-<img width="140"src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black">
-</a>
+<a href="https://github.com/pablordata"><img height="28" src="https://komarev.com/ghpvc/?username=pablordata&label=Visitas%20del%20perfil&color=ff652f&style=for-the-badge" alt="Visitas del perfil"></a>
+<a href="mailto:pablor.data@gmail.com"><img height="28" src="https://img.shields.io/badge/pablor.data@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo"></a>
+<a href="https://www.linkedin.com/in/pablordata/"><img height="28" src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </div>
 <img src="https://readme-typing-svg.herokuapp.com/?font=Roboto&weight=900&size=40=true&vCenter=true&width=500&height=70&duration=4000&color=B3B3B3&lines=Hola+Mundo!+👋;+Soy+Pablo+Rivera!;" />
 <h2>👨🏻‍💻 | Acerca de mí</h2>   
@@ -23,6 +11,8 @@ Soy una persona analítica y autodidacta 🔍💪, enfocada en la calidad de los
 
 <h2 align="left">💼 | Experiencia</h2>
 
+<div align="center">
+
 | Periodo | Cargo | Empresa |
 |---|---|---|
 | Mar 2025 – Presente | Cloud Solutions Engineer (Data) | Empresas Gasco · Santiago, Chile (remoto) |
@@ -30,7 +20,9 @@ Soy una persona analítica y autodidacta 🔍💪, enfocada en la calidad de los
 | Mar 2023 – Oct 2024 | Developer SQL | ITS Solutions · proyecto Scotiabank Colpatria |
 | Oct 2022 – Dic 2022 | Business Intelligence Jr. | Sumer · CDMX, México (remoto) |
 
-Portafolio completo: <a href="https://polfolio-data-engineer.vercel.app/">polfolio-data-engineer.vercel.app</a>
+</div>
+
+<p align="center">Portafolio completo: <a href="https://polfolio-data-engineer.vercel.app/">polfolio-data-engineer.vercel.app</a></p>
 
        
 <h2 align="left">🛠️ | Tecnologías Utilizadas</h2>
