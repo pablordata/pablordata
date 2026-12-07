@@ -15,7 +15,7 @@
 <img width="140"src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black">
 </a>
 </div>
-<img src="https://readme-typing-svg.herokuapp.com/?font=Roboto&weight=900&size=40=true&vCenter=true&width=500&height=70&duration=4000&color=B3B3B3&lines=Hola+Mundo!+👋;+Soy+Pablo+Rivera!;" />
+<img src="https://readme-typing-svg.demolab.com/?font=Roboto&weight=900&size=40=true&vCenter=true&width=500&height=70&duration=4000&color=B3B3B3&lines=Hola+Mundo!+👋;+Soy+Pablo+Rivera!;" />
 <h2>👨🏻‍💻 | Acerca de mí</h2>   
 <br>Ingeniero de Datos con cerca de 4 años construyendo pipelines batch y streaming, procesos ETL/ELT y modelos de datos. Hoy, en <b>Empresas Gasco</b> 🇨🇱, desarrollo soluciones en Google Cloud con BigQuery, Dataflow, Pub/Sub y Cloud Composer (Airflow), con una reducción del 40 % en procesos manuales. Antes, en banca (<b>Banco GNB Sudameris</b> y <b>Scotiabank Colpatria</b>) 🇨🇴, integré datos del core bancario con SQL avanzado, PL/SQL, Informatica PowerCenter y SSIS, bajando 30 % las incidencias operativas.
 </p>
@@ -237,58 +237,18 @@ Portafolio completo: <a href="https://polfolio-data-engineer.vercel.app/">polfol
 </div>
 <h2 align="left">📊 | Estadísticas de GitHub </h2>
 <div align="center">
-<table width="100%">
-  <tr>
-    <td width="50%">
-      <h3 align="center"><strong>Lenguajes más Utilizados</strong></h3>
-      <p align="center">
-        <a href="https://github.com/pablordata">
-          <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs?username=pablordata&show_icons=true&locale=en&layout=compact&theme=codeSTACKr&hide_border=true" alt="pablordata"/>
-        </a>
-      </p>
-    </td>
-    <td width="50%">
-      <h3 align="center"><strong>Estadísticas del GitHub</strong></h3>
-      <p align="center">
-        <a href="https://github.com/pablordata">
-          <img align="center" src="https://github-readme-stats.vercel.app/api?username=pablordata&count_private=true&show_icons=true&theme=codeSTACKr&hide_border=true" alt="pablordata" />
-        </a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-        </a>
-      </p>
-    </td>
-    <td width="50%">
-        </a>
-      </p>
-    </td>
-  </tr>
-<tr>
-    <td width="50%">
-      <h3 align="center"><strong>Estadísticas de Racha</strong></h3>
-      <p align="center">
-        <a href="https://github.com/pablordata">
-          <img align="center" src="https://streak-stats.demolab.com?user=pablordata&theme=codeSTACKr&hide_border=true" alt="pablordata"/>
-        </a>
-      </p>
-    </td>
-<td width="50%">
-  <h3 align="center"><strong>Último Proyecto</strong></h3>
-  <p align="center">
-    <a href="https://github.com/pablordata/proyecto-clima">
-      <img align="center" width="470" 
-           src="https://github-readme-stats.vercel.app/api/pin/?username=pablordata&repo=proyecto-clima&theme=codeSTACKr&hide_border=true" 
-           alt="proyecto-clima"/>
-    </a>
-  </p>
-</td>
-  </tr>
-</table>
-<br />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=pablordata&theme=github_dark" alt="Estadísticas de GitHub"/>
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=pablordata&theme=github_dark" alt="Lenguajes más usados"/>
+</div>
+<div align="center">
+  <img height="170" src="https://streak-stats.demolab.com?user=pablordata&theme=codeSTACKr&hide_border=true" alt="Racha de contribuciones"/>
+</div>
+<p align="center">
+  <b>Último proyecto:</b>
+  <a href="https://github.com/pablordata/proyecto-clima"><img src="https://img.shields.io/badge/proyecto--clima-ver%20repositorio-ff652f?style=for-the-badge&logo=github&logoColor=white" alt="proyecto-clima"/></a>
+</p>
+
 <h2 align="left">📈 | Actividad </h2>
 <div align="center">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=pablordata&bg_color=09131b&color=FFFFFF&line=ff652f&point=ffe400&area=true&hide_border=true&area_color=ff652f&grid=true" border-radius="15">
+  <img width="100%" src="https://ghchart.rshah.org/ff652f/pablordata" alt="Gráfica de contribuciones de pablordata"/>
 </div>
