@@ -13,12 +13,24 @@
 </a>
 <a style="text-decoration: none" target="_blank" href="https://buymeacoffee.com/pablordata" >
 <img width="140"src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black">
+</a>
 </div>
 <img src="https://readme-typing-svg.herokuapp.com/?font=Roboto&weight=900&size=40=true&vCenter=true&width=500&height=70&duration=4000&color=B3B3B3&lines=Hola+Mundo!+👋;+Soy+Pablo+Rivera!;" />
 <h2>👨🏻‍💻 | Acerca de mí</h2>   
-<br>Ingeniero de Datos con más de 4 años de experiencia en ingesta, procesamiento y análisis de datos a gran escala. Especialista en SQL avanzado, Python (Pandas) y procesos ETL, con foco en calidad, integridad y optimización de consultas. Experiencia en arquitectura de bases de datos, validación y transformación de información, apoyando la toma de decisiones con modelos analíticos. Manejo de cloud en AWS y GCP con mentalidad de mejora continua e innovación.
+<br>Ingeniero de Datos con cerca de 4 años construyendo pipelines batch y streaming, procesos ETL/ELT y modelos de datos. Hoy, en <b>Empresas Gasco</b> 🇨🇱, desarrollo soluciones en Google Cloud con BigQuery, Dataflow, Pub/Sub y Cloud Composer (Airflow), con una reducción del 40 % en procesos manuales. Antes, en banca (<b>Banco GNB Sudameris</b> y <b>Scotiabank Colpatria</b>) 🇨🇴, integré datos del core bancario con SQL avanzado, PL/SQL, Informatica PowerCenter y SSIS, bajando 30 % las incidencias operativas.
 </p>
-Desde 2021, he trabajado en la industria tecnológica, destacando en roles de Business Intelligence y Developer SQL en algunas de las startups más importantes de Colombia 🇨🇴. Soy una persona analítica, autodidacta y siempre en búsqueda de nuevos retos 🔍💪, con el compromiso de liderar proyectos que verdaderamente marquen la diferencia y generen impacto 💼🌍.
+Soy una persona analítica y autodidacta 🔍💪, enfocada en la calidad de los datos, la trazabilidad y en entregar información confiable para la toma de decisiones 💼.
+
+<h2 align="left">💼 | Experiencia</h2>
+
+| Periodo | Cargo | Empresa |
+|---|---|---|
+| Mar 2025 – Presente | Cloud Solutions Engineer (Data) | Empresas Gasco · Santiago, Chile (remoto) |
+| Oct 2024 – Mar 2025 | Analista Desarrollador ETL/SQL | ITS Solutions · proyecto Banco GNB Sudameris |
+| Mar 2023 – Oct 2024 | Developer SQL | ITS Solutions · proyecto Scotiabank Colpatria |
+| Oct 2022 – Dic 2022 | Business Intelligence Jr. | Sumer · CDMX, México (remoto) |
+
+Portafolio completo: <a href="https://polfolio-data-engineer.vercel.app/">polfolio-data-engineer.vercel.app</a>
 
        
 <h2 align="left">🛠️ | Tecnologías Utilizadas</h2>
@@ -171,6 +183,10 @@ Desde 2021, he trabajado en la industria tecnológica, destacando en roles de Bu
                <a style="text-decoration: none" target="_blank" href="https://cloud.google.com/?hl=es" >
                <img height="25" src="https://img.shields.io/badge/Google%20Cloud-%234285F4.svg?logo=google-cloud&logoColor=white&style=for-the-badge">
                </a> 
+               <img height="25" src="https://img.shields.io/badge/BigQuery-669DF6?logo=googlebigquery&logoColor=white&style=for-the-badge">
+               <img height="25" src="https://img.shields.io/badge/Dataflow-4285F4?logo=googlecloud&logoColor=white&style=for-the-badge">
+               <img height="25" src="https://img.shields.io/badge/Pub%2FSub-4285F4?logo=googlecloud&logoColor=white&style=for-the-badge">
+               <img height="25" src="https://img.shields.io/badge/Apache%20Airflow-017CEE?logo=apacheairflow&logoColor=white&style=for-the-badge">
                <a style="text-decoration: none" target="_blank" href="https://aws.amazon.com/es/what-is-aws/" >
                <img height="25" src="https://img.shields.io/badge/AWS Amazon Web Services-%23FF9900.svg?logo=amazon-web-services&logoColor=white&style=for-the-badge">
                </a> 
@@ -193,13 +209,13 @@ Desde 2021, he trabajado en la industria tecnológica, destacando en roles de Bu
        <img src="https://yt3.googleusercontent.com/jSVrx7B9DIXfx7-Mh16nzdqXcBFoa-FV3fgItxePwv17Dst-U-JuC3_TR6rLq0quRjJPpHy5RQ=s900-c-k-c0x00ffffff-no-rj" width="90" alt="UPS.png"/><br>
        <img src="https://flagcdn.com/us.svg" height="20" alt="Ec.png"/><br>
        <strong>Data Engineer</strong>
-       <br>Enero 2024 – Presente<br>
+       <br>Enero 2025 – Presente<br>
       </td>
       <td align="center">
        <strong>F. U. COMPENSAR</strong><br>
        <img src="https://yt3.googleusercontent.com/SzuYcWEQsWoXwMW8HGO397jY-VLx5VJ3G2fKtr0un7SwF8TanqwTL5EZG_FGkpGpyfH_PihiGg=s900-c-k-c0x00ffffff-no-rj" width="90" alt="UPS.png"/><br>
        <img src="https://flagcdn.com/co.svg" height="20" alt="Ec.png"/><br>
-       <strong>Software Engineer</strong>
+       <strong>Ingeniería de Software (en curso)</strong>
        <br>Junio 2023 – Presente<br>
       </td>
       </td>
@@ -207,15 +223,15 @@ Desde 2021, he trabajado en la industria tecnológica, destacando en roles de Bu
        <strong>UDEMY</strong><br>
        <img src="https://pbs.twimg.com/profile_images/1415324297304977411/p9kTpGac_400x400.png" width="90" alt="UPS.png"/><br>
        <img src="https://flagcdn.com/us.svg" height="20" alt="Ec.png"/><br>
-       <strong>Habilidades Tecnológicas</strong>
-       <br>Enero 2021 – Presente<br>
+       <strong>Cursos de SQL, SSIS y Excel</strong>
+       <br>2024 – 2025<br>
       </td>
       <td align="center">
        <strong>F. U. KONRAD LORENZ</strong><br>
        <img src="https://yt3.googleusercontent.com/7OF6fCvYRpJT-d1Fta3FBlBZWbrxah9fYleMEXYCd7DhXQFOTYdLuOBpv7rwKoyfVXLdRE8YxQ=s160-c-k-c0x00ffffff-no-rj" width="90" alt="UPS.png"/><br>
        <img src="https://flagcdn.com/co.svg" height="20" alt="Ec.png"/><br>
-       <strong>Systems Engineering</strong>
-       <br>Enero 2022 -  Diciembre 2022<br>
+       <strong>Ingeniería de Sistemas</strong>
+       <br>Enero 2022 – Diciembre 2022<br>
       </td>
   </table>
 </div>
@@ -232,7 +248,7 @@ Desde 2021, he trabajado en la industria tecnológica, destacando en roles de Bu
       </p>
     </td>
     <td width="50%">
-      <h3 align="center"><strong>Estadísticas deL GitHub</strong></h3>
+      <h3 align="center"><strong>Estadísticas del GitHub</strong></h3>
       <p align="center">
         <a href="https://github.com/pablordata">
           <img align="center" src="https://github-readme-stats.vercel.app/api?username=pablordata&count_private=true&show_icons=true&theme=codeSTACKr&hide_border=true" alt="pablordata" />
@@ -272,7 +288,7 @@ Desde 2021, he trabajado en la industria tecnológica, destacando en roles de Bu
   </tr>
 </table>
 <br />
-<h2 align="left">📈 | Estadísticas de GitHub </h2>
+<h2 align="left">📈 | Actividad </h2>
 <div align="center">
     <img src="https://github-readme-activity-graph.vercel.app/graph?username=pablordata&bg_color=09131b&color=FFFFFF&line=ff652f&point=ffe400&area=true&hide_border=true&area_color=ff652f&grid=true" border-radius="15">
 </div>
