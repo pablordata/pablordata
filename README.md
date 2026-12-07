@@ -245,7 +245,7 @@ Portafolio completo: <a href="https://polfolio-data-engineer.vercel.app/">polfol
 </div>
 <p align="center">
   <b>Último proyecto:</b>
-  <a href="https://github.com/pablordata/proyecto-clima"><img src="https://img.shields.io/badge/proyecto--clima-ff652f?style=for-the-badge&logo=github&logoColor=white" alt="proyecto-clima"/></a>
+  <a href="https://github.com/pablordata/proyecto-clima">proyecto-clima ↗</a>
 </p>
 
 <h2 align="left">📈 | Actividad </h2>
