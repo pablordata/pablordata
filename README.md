@@ -15,7 +15,7 @@
 <img width="140"src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black">
 </a>
 </div>
-<img src="https://readme-typing-svg.demolab.com/?font=Roboto&weight=900&size=40=true&vCenter=true&width=500&height=70&duration=4000&color=B3B3B3&lines=Hola+Mundo!+👋;+Soy+Pablo+Rivera!;" />
+<img src="https://readme-typing-svg.herokuapp.com/?font=Roboto&weight=900&size=40=true&vCenter=true&width=500&height=70&duration=4000&color=B3B3B3&lines=Hola+Mundo!+👋;+Soy+Pablo+Rivera!;" />
 <h2>👨🏻‍💻 | Acerca de mí</h2>   
 <br>Ingeniero de Datos con cerca de 4 años construyendo pipelines batch y streaming, procesos ETL/ELT y modelos de datos. Hoy, en <b>Empresas Gasco</b> 🇨🇱, desarrollo soluciones en Google Cloud con BigQuery, Dataflow, Pub/Sub y Cloud Composer (Airflow), con una reducción del 40 % en procesos manuales. Antes, en banca (<b>Banco GNB Sudameris</b> y <b>Scotiabank Colpatria</b>) 🇨🇴, integré datos del core bancario con SQL avanzado, PL/SQL, Informatica PowerCenter y SSIS, bajando 30 % las incidencias operativas.
 </p>
@@ -245,7 +245,7 @@ Portafolio completo: <a href="https://polfolio-data-engineer.vercel.app/">polfol
 </div>
 <p align="center">
   <b>Último proyecto:</b>
-  <a href="https://github.com/pablordata/proyecto-clima"><img src="https://img.shields.io/badge/proyecto--clima-ver%20repositorio-ff652f?style=for-the-badge&logo=github&logoColor=white" alt="proyecto-clima"/></a>
+  <a href="https://github.com/pablordata/proyecto-clima"><img src="https://img.shields.io/badge/proyecto--clima-ff652f?style=for-the-badge&logo=github&logoColor=white" alt="proyecto-clima"/></a>
 </p>
 
 <h2 align="left">📈 | Actividad </h2>
