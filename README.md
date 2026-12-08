@@ -242,5 +242,5 @@ Soy una persona analítica y autodidacta 🔍💪, enfocada en la calidad de los
 
 <h2 align="left">📈 | Actividad </h2>
 <div align="center">
-  <img width="100%" src="https://ghchart.rshah.org/ff652f/pablordata" alt="Gráfica de contribuciones de pablordata"/>
+  <img width="100%" src="./assets/actividad.svg" alt="Gráfica de contribuciones de pablordata en naranja"/>
 </div>
