@@ -229,11 +229,7 @@ Soy una persona analítica y autodidacta 🔍💪, enfocada en la calidad de los
 </div>
 <h2 align="left">📊 | Estadísticas de GitHub </h2>
 <div align="center">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=pablordata&theme=github_dark" alt="Estadísticas de GitHub"/>
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=pablordata&theme=github_dark" alt="Lenguajes más usados"/>
-</div>
-<div align="center">
-  <img height="170" src="https://streak-stats.demolab.com?user=pablordata&theme=codeSTACKr&hide_border=true" alt="Racha de contribuciones"/>
+  <img width="100%" src="./assets/estadisticas.svg" alt="Contribuciones totales, último año y rachas de pablordata"/>
 </div>
 <p align="center">
   <b>Último proyecto:</b>
