@@ -22,7 +22,7 @@ Soy una persona analítica y autodidacta 🔍💪, enfocada en la calidad de los
 
 </div>
 
-<p align="center">Portafolio completo: <a href="https://polfolio-data-engineer.vercel.app/">polfolio-data-engineer.vercel.app</a></p>
+<p align="center">Portafolio completo: <a href="https://pablorivera-data.vercel.app/">pablorivera-data.vercel.app</a></p>
 
        
 <h2 align="left">🛠️ | Tecnologías Utilizadas</h2>
